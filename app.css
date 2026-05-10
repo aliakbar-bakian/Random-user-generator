@@ -1,0 +1,46 @@
+.random_card_section {
+    padding: 100px;
+
+}
+
+.header {
+    text-align: center;
+    padding-bottom: 10px;
+    border-bottom: 1px solid black;
+    margin-bottom: 20px;
+}
+
+.gender {
+    text-align: center;
+}
+
+.input {
+    display: block;
+    margin: 0 auto 10px auto;
+    width: 50%;
+
+}
+
+.body {
+    padding-bottom: 10px;
+    border-bottom: 1px solid black;
+    margin-bottom: 10px;
+}
+
+.generator {
+    border: 1px solid transparent;
+    outline: none;
+    padding: 10px;
+    border-radius: 15px;
+    background-color: #ffff ;
+    color: black;
+    margin: 0 auto;
+    display: flex;
+    opacity: .8;
+    transition: 250ms;
+}
+
+.generator:hover{
+    border: 1px solid black;
+}
+
